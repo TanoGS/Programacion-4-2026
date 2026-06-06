@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Login UTN</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="login-box">
+    <h2>Ingreso al Sistema</h2>
+    <div class="form-group">
+        <label>Usuario:</label>
+        <input type="text" id="user" required>
+    </div>
+    <div class="form-group">
+        <label>Clave:</label>
+        <input type="password" id="pass" required>
+    </div>
+    <button onclick="realizarLogin()">Ingresar</button>
+    <div id="mensaje"></div>
+</div>
+
+<script>
+    function realizarLogin() {
+        const user = document.getElementById('user').value;
+        const pass = document.getElementById('pass').value;
+        
+        const url = `http://localhost:8080/api/login?user=${encodeURIComponent(user)}&pass=${encodeURIComponent(pass)}`;
+
+        fetch(url)
+            .then(response => response.json())
+            .then(data => {
+                if (data.respuesta === "OK") {
+                    sessionStorage.setItem('usuarioActivo', user);
+                    window.location.href = "lista.html";
+                } else {
+                    document.getElementById('mensaje').innerText = data.mje;
+                }
+            })
+            .catch(error => {
+                document.getElementById('mensaje').innerText = "Error al conectar con el servidor.";
+                console.error("Error:", error);
+            });
+    }
+</script>
+
+</body>
+</html>

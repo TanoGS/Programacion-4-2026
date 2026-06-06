@@ -1,0 +1,4 @@
+@import "tailwindcss";
+html {
+    filter: invert(1);
+}

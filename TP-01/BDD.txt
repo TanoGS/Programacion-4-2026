@@ -1,0 +1,18 @@
+CREATE DATABASE IF NOT EXISTS utn_db;
+USE utn_db;
+
+CREATE TABLE usuarios_utn (
+    Id INT AUTO_INCREMENT PRIMARY KEY,
+    usuario VARCHAR(20) NOT NULL,
+    clave VARCHAR(20) NOT NULL,
+    apellido VARCHAR(50),
+    nombre VARCHAR(50),
+    bloqueado CHAR(1) DEFAULT 'N'
+);
+
+-- Insertamos usuarios de prueba (La contraseña para todos es '123456')
+INSERT INTO usuarios_utn (usuario, clave, apellido, nombre, bloqueado) VALUES
+('mjmartinez', '123456', 'MARTINEZ', 'MARIA JOSE', 'N'),
+('rcsiri', '123456', 'SIRI', 'Rocio Cecilia', 'N'),
+('mfsilvestre', '123456', 'SILVESTRE', 'MARIA FLORENCIA', 'Y'),
+('apessina', '123456', 'PESSINA', 'ALCIDES NORMAN', 'N');

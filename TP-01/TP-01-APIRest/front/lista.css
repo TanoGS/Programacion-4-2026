@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.info {
+    background-color: #5cb85c;
+    border-radius: 5px;
+    padding: 1px;
+    display: flex;
+    justify-content: center;
+}
+
+.usuario {}
+
+.sesion {
+    width: 100px;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-left: auto;
+}
+
+.search-box {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th,
+td {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #eee;
+}
+
+.fila-bloqueada {
+    background-color: #fd9f8b;
+}
+
+.fila-desbloqueada {
+    background-color: #cef8c6;
+}
+
+button.btn-block {
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+button.btn-unblock {
+    background-color: #5cb85c;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}

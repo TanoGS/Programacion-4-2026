@@ -1,0 +1,7 @@
+Dentro de la ruta back
+
+Crear node_modules:
+npm install express
+
+Run backend:
+node server.js
