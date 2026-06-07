@@ -1,27 +1,4 @@
-Public Key
-APP_USR-129d6168-9732-4aec-8680-a4d5be937e52
-
-Access Token
-APP_USR-440862158399356-053110-88fe076a9784d883d5842e8dec40a822-3438707682
-
-N.º de la aplicación
-440862158399356
-
-Usuario de prueba
-TESTUSER498692192433715061
-
-Contraseña
-Qrlp39uqMw
-
-Código de verificación
-707682
-
-Mastercard
-5031 7557 3453 0604
-123
-11/30
-
 NGROK - Ejecutar .exe y pegar config de la pagina
-ngrok config add-authtoken 3EVjed1HMjhnBYuyN9apLE4pEg7_4PtkgRFtz9UBZnoF7Z6cR
+ngrok config add-authtoken 
 
 ngrok http 5173
